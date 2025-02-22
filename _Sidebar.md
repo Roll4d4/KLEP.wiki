@@ -7,6 +7,7 @@
 ### 🧠 **Core Concepts**
 - [KLEP Neurons](KLEP-Neurons)
 - [Keys](Core-Concepts-Keys)
+    - [Property Manager](Core-Concepts-PropertyManager)
 - [Locks](Core-Concepts-Locks)
 - [Executables](Core-Concepts-Executables)
 
