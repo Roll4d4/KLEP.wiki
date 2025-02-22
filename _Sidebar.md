@@ -8,6 +8,7 @@
 - [KLEP Neurons](KLEP-Neurons)
 - [Keys](Core-Concepts-Keys)
     - [Property Manager](Core-Concepts-PropertyManager)
+    - [Slash Key Loader](Core-Concepts-KeyLoader)
 - [Locks](Core-Concepts-Locks)
 - [Executables](Core-Concepts-Executables)
 
