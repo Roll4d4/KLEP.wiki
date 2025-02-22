@@ -83,48 +83,6 @@ public bool EvaluateCondition(HashSet<KLEPKey> elements)
 
 ---
 
-## 🔄 **Example Scenario:**
-
-### 🎮 **Use Case:** Opening a Door in a Game  
-
-1. **The Scenario:**  
-   - The **player approaches a locked door**.  
-   - The **door only opens** if the **player has the `KeyItem_KEY`** and **the `DoorUnlocked_KEY` is not present**.  
-
-2. **Lock Setup:**  
-```csharp
-// Create a new lock for the door
-KLEPLock doorLock = ScriptableObject.CreateInstance<KLEPLock>();
-doorLock.LockName = "DoorLock";
-doorLock.Attractiveness = 10.0f; // Higher priority if multiple actions are available
-
-// Define conditions for the lock
-KLEPCondition keyCondition = new KLEPCondition
-{
-    keyName = "KeyItem_KEY",
-    keyMustExist = true,
-    isOrCondition = false
-};
-
-KLEPCondition doorUnlockedCondition = new KLEPCondition
-{
-    keyName = "DoorUnlocked_KEY",
-    keyMustExist = false,
-    isOrCondition = false
-};
-
-// Add conditions to the lock
-doorLock.conditions = new List<KLEPCondition> { keyCondition, doorUnlockedCondition };
-```
-
-3. **Execution Flow:**  
-
-- The **agent evaluates the lock** using **`IsSatisfiedByAgent`**.  
-- If the **player has the key** and **the door is not already unlocked**, the **lock opens**.  
-- This **triggers the executable** that **opens the door**, such as **playing an animation** or **changing the door's state**.  
-
----
-
 ## 🚦 **Key Takeaways:**  
 
 1. **Locks Control Flow:**  
@@ -144,7 +102,3 @@ doorLock.conditions = new List<KLEPCondition> { keyCondition, doorUnlockedCondit
 ## ✅ **Conclusion:**  
 
 **KLEPLocks** are the **gatekeepers** of **KLEP's decision-making process**. By **evaluating conditions** and **controlling when executables can fire**, they **maintain a structured flow** in the **neuron's behavior cycle**. This ensures that **agents only act when appropriate**, supporting **both simple triggers** and **complex logical flows**.  
-
----
-
-This **explanation** provides a **clear and structured overview** of how **KLEPLocks** function, their **role in KLEP**, and **practical examples** of **how to use them**. Does this hit the **mark**, or would you like **more focus** on **specific lock behaviors**, like **manual control** or **edge cases**? 😊
