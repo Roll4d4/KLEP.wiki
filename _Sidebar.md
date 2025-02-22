@@ -2,8 +2,7 @@
 
 ### 🚀 **Getting Started**
 - [Home](Home)
-- [Installation](Installation)
-- [Setup Instructions](Setup-Instructions)
+- [Installation/Setup](Installation)
 
 ### 🧠 **Core Concepts**
 - [Keys, Locks, and Executables](Core-Concepts)
