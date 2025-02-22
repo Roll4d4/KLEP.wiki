@@ -5,8 +5,8 @@
 - [Installation/Setup](Installation)
 
 ### 🧠 **Core Concepts**
-- [Keys, Locks, and Executables](Core-Concepts)
 - [KLEP Neurons](KLEP-Neurons)
+- [Keys, Locks, and Executables](Core-Concepts)
 - [Sensors, Routers, and Goals](Sensors-Routers-Goals)
 
 ### 🎮 **Examples and Tutorials**
