@@ -75,7 +75,6 @@ When a **key (transmitter)** is **pushed into the system**, it **waits for a mat
 ---
 
 ### 💡 **When to Use Immortal Keys:**  
-- **Team ID Keys:** To maintain **consistent state information** across **behavior cycles**.  
 - **Persistent States:** When an **agent** needs to **remember an instruction** (e.g., **stay in cover** until **explicitly told to move**).  
 - **Configuration or Mode Keys:** Such as **"IsInCombatMode_KEY"**, which might only **clear** when the **agent exits combat**.  
 
