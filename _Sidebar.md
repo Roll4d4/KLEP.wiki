@@ -7,8 +7,8 @@
 ### 🧠 **Core Concepts**
 - [KLEP Neurons](KLEP-Neurons)
 - [Keys](Core-Concepts-Keys)
-- [Keys](Core-Concepts-Locks)
-- [Keys](Core-Concepts-Executables)
+- [Locks](Core-Concepts-Locks)
+- [Executables](Core-Concepts-Executables)
 
 ### 🎮 **Examples and Tutorials**
 - [Zombie AI Setup](Zombie-AI-Setup)
