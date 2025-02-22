@@ -6,8 +6,9 @@
 
 ### 🧠 **Core Concepts**
 - [KLEP Neurons](KLEP-Neurons)
-- [Keys, Locks, and Executables](Core-Concepts)
-- [Sensors, Routers, and Goals](Sensors-Routers-Goals)
+- [Keys](Core-Concepts-Keys)
+- [Keys](Core-Concepts-Locks)
+- [Keys](Core-Concepts-Executables)
 
 ### 🎮 **Examples and Tutorials**
 - [Zombie AI Setup](Zombie-AI-Setup)
