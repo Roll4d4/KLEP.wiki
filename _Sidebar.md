@@ -11,6 +11,7 @@
     - [Slash Key Loader](Core-Concepts-KeyLoader)
 - [Locks](Core-Concepts-Locks)
 - [Executables](Core-Concepts-Executables)
+- [Goals](KlepGoal)
 - [KLEPAgent](KlepAgent)
 
 ### 🎮 **Examples and Tutorials**
