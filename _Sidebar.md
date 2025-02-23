@@ -28,7 +28,7 @@
 - [Klep Emotions](KlepEmotion)
 - [Klep Ethics](KlepEthics)
 - [SlashMemory](SlashMemory)
-- [KlepConsious](ThePlanner)
+- [KlepConscience](KlepConscience)
 
 ### 🧬 **Contributing**
 - [How to Contribute](How-to-Contribute)
