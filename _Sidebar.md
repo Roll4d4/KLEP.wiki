@@ -12,8 +12,6 @@
 - [Locks](Core-Concepts-Locks)
 - [Executables](Core-Concepts-Executables)
 - [KLEPAgent](KlepAgent)
-- [SlashBridge](SlashBridge)
-- [SlashSave](SlashSave)
 
 ### 🎮 **Examples and Tutorials**
 - [Zombie AI Setup](Zombie-AI-Setup)
@@ -21,11 +19,8 @@
 - [Advanced AI Scenarios](Advanced-AI-Scenarios)
 
 ### 🛠️ **Scripts and Components**
-- [Script Reference](Script-Reference)
-- [KLEPAgent](KLEPAgent)
-- [KLEPGoal](KLEPGoal)
-- [SLASHBridge](SLASHBridge)
-- [SLASHSave](SlashSave)
+- [SlashBridge](SlashBridge)
+- [SlashSave](SlashSave)
 
 ### 💡 **Troubleshooting and Tips**
 - [Common Issues](Common-Issues)
