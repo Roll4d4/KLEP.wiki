@@ -10,6 +10,7 @@
     - [Property Manager](Core-Concepts-PropertyManager)
     - [Slash Key Loader](Core-Concepts-KeyLoader)
 - [Locks](Core-Concepts-Locks)
+- [SlashKeyManager](Keymanager)
 - [Executables](Core-Concepts-Executables)
 - [Goals](KlepGoal)
 - [KLEPAgent](KlepAgent)
