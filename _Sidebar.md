@@ -12,6 +12,7 @@
 - [Locks](Core-Concepts-Locks)
 - [Executables](Core-Concepts-Executables)
 - [KLEPAgent](KlepAgent)
+- [SlashBridge](SlashBridge)
 
 ### 🎮 **Examples and Tutorials**
 - [Zombie AI Setup](Zombie-AI-Setup)
