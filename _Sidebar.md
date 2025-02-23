@@ -24,10 +24,11 @@
 - [SlashBridge](SlashBridge)
 - [SlashSave](SlashSave)
 
-### 💡 **Troubleshooting and Tips**
-- [Common Issues](Common-Issues)
-- [Best Practices](Best-Practices)
-- [FAQ](FAQ)
+### 💡 **Experimental/Project Projections**
+- [Klep Emotions](KlepEmotion)
+- [Klep Ethics](KlepEthics)
+- [SlashMemory](SlashMemory)
+- [KlepConsious](ThePlanner)
 
 ### 🧬 **Contributing**
 - [How to Contribute](How-to-Contribute)
