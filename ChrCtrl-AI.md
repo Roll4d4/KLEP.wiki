@@ -31,7 +31,7 @@ The **Movement Action** then interprets this key and instructs the **Character C
 ---
 
 ## 🎬 **What It Looks Like:**  
-📽️ *[GIF: KLEP Character Controller in Action](https://github.com/Roll4d4/KLEP/blob/main/docs/images/Klep_ChrCTRL.gif)*
+📽️ *[GIF: KLEP Character Controller in Action](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Klep_ChrCTRL.gif)*
 
 ---
 
