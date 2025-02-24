@@ -25,6 +25,7 @@
 - [SlashSave](SlashSave)
 
 ### 💡 **Experimental/Project Projections**
+- [Principles behind Ethics -> Emotions](KlepPhilosophy)
 - [Klep Emotions](KlepEmotion)
 - [Klep Ethics](KlepEthics)
 - [SlashMemory](SlashMemory)
