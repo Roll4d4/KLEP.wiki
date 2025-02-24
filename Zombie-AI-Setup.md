@@ -79,7 +79,11 @@ This example demonstrates how KLEP enables **autonomous decision-making** by an 
 - When the **target is within attack range**, the **attack action will fire**.  
 - The **target's renderer** will **change color to red**, indicating an **attack state**.  
 - If the **target moves out of range**, the **renderer resets** to its **default color**.  
+---
 
+📷
+---
+![Making Goal](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Zombie_MakingGoal.gif)
 ---
 
 ### 6. **Set Executables to Be Managed by the Goal:**  
