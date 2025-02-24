@@ -16,9 +16,8 @@
 - [KLEPAgent](KlepAgent)
 
 ### 🎮 **Examples and Tutorials**
+- [Character Controller](ChrCtrl-AI)
 - [Zombie AI Setup](Zombie-AI-Setup)
-- [Resource Collection AI](Resource-Collection-AI)
-- [Advanced AI Scenarios](Advanced-AI-Scenarios)
 
 ### 🛠️ **Scripts and Components**
 - [SlashBridge](SlashBridge)
