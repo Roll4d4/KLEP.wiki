@@ -110,8 +110,7 @@ The **Movement Action** then interprets this key and instructs the **Character C
 - Test your setup by pressing **Play** in the Unity Editor.  
 - Your character should now move according to your input, demonstrating the full **KLEP process** in action.  
 
-📽️ *[GIF: Testing the Character Controller](link_to_gif)*  
-
+📽️ ![GIF: Testing the Character Controller](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Klep_KeysGeneratingInAction.gif)
 ---
 
 ## 🔑 **Creating a Key Loader**
