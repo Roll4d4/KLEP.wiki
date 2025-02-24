@@ -110,7 +110,9 @@ The **Movement Action** then interprets this key and instructs the **Character C
 - Test your setup by pressing **Play** in the Unity Editor.  
 - Your character should now move according to your input, demonstrating the full **KLEP process** in action.  
 
-📽️ ![GIF: Testing the Character Controller](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Klep_KeysGeneratingInAction.gif)
+📽️ 
+---
+![GIF: Testing the Character Controller](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Klep_KeysGeneratingInAction.gif)
 ---
 
 ## 🔑 **Creating a Key Loader**
@@ -141,7 +143,9 @@ A **Key Loader** is essential for defining key properties. In this setup, we nee
 4. **Done!**  
 - Your **Key Loader** is now configured to carry mouse data and ensure all executables receive the expected properties.
 
-📽️ ![GIF: Creating a Key Loader](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Klep_MakingAKeyLoader.gif)
+📽️ 
+---
+![GIF: Creating a Key Loader](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Klep_MakingAKeyLoader.gif)
 ---
 
 ## 🚧 **Note:**  
