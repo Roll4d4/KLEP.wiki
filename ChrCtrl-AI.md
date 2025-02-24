@@ -142,8 +142,7 @@ A **Key Loader** is essential for defining key properties. In this setup, we nee
 4. **Done!**  
 - Your **Key Loader** is now configured to carry mouse data and ensure all executables receive the expected properties.
 
-📽️ *[GIF: Creating a Key Loader](link_to_gif)*  
-
+📽️ ![GIF: Creating a Key Loader](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Klep_MakingAKeyLoader.gif)
 ---
 
 ## 🚧 **Note:**  
