@@ -16,8 +16,10 @@ This example demonstrates how KLEP enables **autonomous decision-making** by an 
 
 ## ⚙️ **Setup Steps:**  
 
+📷
 ---
-
+![Starting setup](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Zombie_StartingSetup.gif)
+---
 ### 1. **Create the AI Agent:**  
 - **Duplicate** the **character controller setup** from the **previous example**.  
 - **Disable user input:**  
@@ -27,6 +29,10 @@ This example demonstrates how KLEP enables **autonomous decision-making** by an 
 
 ---
 
+📷
+---
+![Starting setup](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Zombie_MakingKey.gif)
+---
 ### 2. **Set Up Team Keys and Key Loader:**  
 - **Navigate to the Key Loader** (or **create a new one**) and **add a new property**:  
    - Property Name: **TeamID**  
