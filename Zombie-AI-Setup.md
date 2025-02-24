@@ -91,12 +91,17 @@ This example demonstrates how KLEP enables **autonomous decision-making** by an 
 - **Toggle the "Managed By Goal" boolean** to **true** for both **AttackPlayerAction** and **Zombie_MoveToEnemy**.  
 - This ensures that **only the goal** will **control when these executables fire**, **preventing the agent** from **independently choosing them**.  
 - **Goals can manage other goals**, so **nested goals** will also be **treated as managed**.  
+---
+
+📷
+---
+![Making Goal](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Zombie_toggleManagedByGoal.gif)
 
 ---
 
 ### 7. **Create the `AttackPlayerGoal`:**  
 
-1. **Create a new script** called **AttackPlayerGoal**.  
+1. **Create a new script** if you have not already done so, call it **AttackPlayerGoal**.
 2. **Inherit from `KLEPGoal`**, leaving the **script body empty** (all necessary functionality is handled by the **base class**).  
 3. **Assign this script** to the **parent object** that **holds the router and attack executables**.  
 
@@ -109,7 +114,11 @@ This example demonstrates how KLEP enables **autonomous decision-making** by an 
 - **Set the execution requirement** to **"None Need to Fire"**:  
    - This allows the **goal to progress** to the **next layer** **without waiting** for the **router to complete**.  
 - **Add another layer** and **assign the `AttackPlayerAction`** to it.  
+---
 
+📷
+---
+![GoalLayers](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/GoalLayers.png)
 ---
 
 ### 🧠 **Understanding Goal Layer Execution:**  
@@ -122,10 +131,7 @@ This example demonstrates how KLEP enables **autonomous decision-making** by an 
 
 ## 🎬 **Visual Demonstration:**  
 
-- **Gif 1:** The **zombie detects the target** and **begins moving** towards it.  
-- **Gif 2:** The **router generates mock input**, allowing the **zombie to navigate autonomously**.  
-- **Gif 3:** The **zombie reaches attack range**, and the **target turns red** to **indicate the attack state**.  
-- **Gif 4:** When the **target moves away**, the **renderer resets**, demonstrating the **goal system's dynamic behavior**.  
+![zombie Klep](https://raw.githubusercontent.com/Roll4d4/KLEP/refs/heads/main/docs/images/Zombie_KLEP.gif)
 
 ---
 
